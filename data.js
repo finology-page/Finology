@@ -22,9 +22,9 @@ window.SITE = {
       "price": "Beginner"
     },
     {
-      "title": "Live mentorship",
-      "desc": "Small-group sessions where we review setups, mistakes and your trading journal together.",
-      "price": "Group"
+      "title": "Pine Script Development ",
+      "desc": "Turn your idea's and strategies in to pine script, It will more helpful to understand the market.",
+      "price": "Independent "
     },
     {
       "title": "Strategy and risk review",
